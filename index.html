@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>揪輪體驗活動：丹鳳山｜揪輪 × GO FORMOSA</title>
+<meta property="og:title" content="揪輪體驗活動：丹鳳山｜揪輪 × GO FORMOSA">
+<meta property="og:description" content="你有想過，讓行動不便的朋友也能一起上山嗎？2027/1/3（日）丹鳳山，限額 20 人。">
+<meta property="og:image" content="https://lh3.googleusercontent.com/d/1B_hPqIzmip2pACCL0UDVOvpMGWh_NeFQ=w1600">
+<link rel="preconnect" href="https://script.google.com">
+<link rel="preconnect" href="https://script.googleusercontent.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{--green:#2f5d3a;--green2:#4c7d55;--soft:#e8efe6;--accent:#e08a3c;--bg:#f6f4ef;--ink:#23302a;--muted:#6b7570;--line:#dfe3dc}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Sans TC',sans-serif;line-height:1.75}
+  .hero{background:linear-gradient(160deg,#1c2a20,#2f4a36);background-size:cover;background-position:center;color:#fff;padding:72px 20px 104px;text-align:center;position:relative;overflow:hidden;isolation:isolate}
+  .hero.has-img:before{content:'';position:absolute;inset:0;background:rgba(0,0,0,var(--dim,.55));z-index:1}
+  .hero.has-img:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.45));z-index:1}
+  .hero > *{position:relative;z-index:2}
+  .hero.has-img h1,.hero.has-img .sub{text-shadow:0 2px 12px rgba(0,0,0,.5)}
+  .hero.has-img{background-position:var(--focus,50% 62%)}
+  @media(max-width:520px){.hero.has-img{background-position:50% 100%}}
+  .logos{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+  .logos img{height:48px;max-width:170px;object-fit:contain}
+  .logos span{opacity:.75;font-size:18px}
+  .tag{display:inline-block;border:1px solid rgba(255,255,255,.6);border-radius:99px;padding:2px 14px;font-size:13px;letter-spacing:2px}
+  h1{font-size:30px;font-weight:900;margin:14px 0 4px;letter-spacing:1px;text-shadow:0 2px 8px rgba(0,0,0,.2)}
+  .sub{opacity:.9;margin:0}
+  .spots{display:inline-block;margin-top:18px;background:var(--accent);padding:6px 18px;border-radius:99px;font-weight:700}
+  .dl{display:block;margin-top:8px;font-size:14px;opacity:.85}
+
+  .steps{max-width:640px;margin:-28px auto 18px;padding:14px 18px;background:#fff;border-radius:14px;box-shadow:0 2px 10px rgba(0,0,0,.06);display:flex;align-items:center;position:relative;width:calc(100% - 32px)}
+  .step{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:14px;white-space:nowrap}
+  .step i{font-style:normal;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;border:1px solid var(--line)}
+  .step.on{color:var(--green);font-weight:700}
+  .step.on i{background:var(--green);color:#fff;border-color:var(--green)}
+  .step.ok i{background:var(--soft);color:var(--green);border-color:var(--soft)}
+  .bar{flex:1;height:2px;background:var(--line);margin:0 10px;border-radius:2px}
+  .bar.ok{background:var(--green2)}
+
+  .wrap{max-width:640px;margin:0 auto 40px;padding:0 16px}
+  .card{background:#fff;border-radius:16px;padding:24px 22px;margin-bottom:16px;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+  h2{font-size:18px;margin:0 0 14px;color:var(--green);display:flex;align-items:center;gap:8px}
+  h2:before{content:'';width:5px;height:18px;background:var(--accent);border-radius:3px;flex:none}
+  .intro p{margin:0 0 12px}
+  .intro p:first-child{font-weight:700;font-size:17px;color:var(--green)}
+  .intro p:last-child{margin-bottom:0}
+  .photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:16px}
+  .photos:empty{display:none}
+  .photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block;background:var(--soft)}
+  .info{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+  .info div{flex:1 1 auto;background:var(--soft);border-radius:10px;padding:10px 14px;white-space:nowrap}
+  .info b{display:block;font-size:12px;color:var(--muted);font-weight:500}
+  .tl{border-left:2px solid var(--soft);margin-left:6px;padding-left:18px}
+  .tl > div{position:relative;padding-bottom:16px}
+  .tl > div:last-child{padding-bottom:0}
+  .tl > div:before{content:'';position:absolute;left:-25px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--green2);border:2px solid #fff}
+  .tl time{font-weight:700;color:var(--green);font-size:14px}
+  .tl .it{font-weight:500}
+  .tl small{display:block;color:var(--muted);font-size:14px}
+  .fee p{margin:0 0 12px}
+  .bank{background:var(--soft);border-radius:12px;padding:12px 16px;margin:0 0 12px}
+  .bank div{display:grid;grid-template-columns:72px 1fr auto;gap:10px;padding:3px 0;align-items:start}
+  .bank b{color:var(--muted);font-weight:500;font-size:14px;padding-top:2px}
+  .bank span{font-weight:700}
+  .copy{border:1px solid var(--green2);background:#fff;color:var(--green);border-radius:8px;font:inherit;font-size:12px;padding:2px 10px;cursor:pointer}
+  .fee .note{font-size:14px;color:var(--muted);margin:0}
+
+  label{display:block;font-weight:500;margin:16px 0 6px;font-size:15px}
+  label .req{color:var(--accent)}
+  .hint{display:block;font-size:12px;color:var(--muted);font-weight:400;line-height:1.5}
+  input[type=text],input[type=email],input[type=tel],input[type=date]{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:16px;background:#fbfcfa;color:var(--ink);-webkit-appearance:none;appearance:none;min-height:50px}
+  input:focus{outline:none;border-color:var(--green2);background:#fff}
+  .opts{display:flex;flex-wrap:wrap;gap:8px}
+  .opts label{margin:0;font-weight:400;border:1px solid var(--line);border-radius:10px;padding:9px 18px;cursor:pointer;display:flex;gap:6px;align-items:center}
+  .opts input{accent-color:var(--green)}
+  .group{margin-top:22px;padding-top:4px;border-top:1px dashed var(--line)}
+  .group > p{margin:12px 0 0;font-weight:700;color:var(--green);font-size:14px}
+  .group .bank{margin:10px 0 0}
+  .group #feeAmt{font-weight:500;color:var(--muted)}
+  .agree{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;margin-top:22px;line-height:1.6}
+  .agree input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:var(--green)}
+  .privacy{font-size:13px;color:var(--muted);margin:10px 0 0}
+
+  .btns{display:flex;gap:10px;margin-top:22px}
+  button.main{flex:1;padding:15px;border:0;border-radius:12px;background:var(--green);color:#fff;font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+  button.ghost{flex:0 0 auto;padding:15px 20px;background:#fff;color:var(--green);border:1px solid var(--line);border-radius:12px;font:inherit;font-weight:700;cursor:pointer}
+  button:disabled{opacity:.6;cursor:default}
+  .err{color:#c0392b;margin-top:12px;font-size:14px;text-align:center}
+  .done{text-align:center;padding:40px 22px}
+  .done .big{font-size:48px}
+  .done h2{justify-content:center}
+  .linebtn{display:inline-block;margin-top:16px;background:#06c755;color:#fff;text-decoration:none;padding:12px 26px;border-radius:12px;font-weight:700}
+  .hide{display:none!important}
+  #boot{position:fixed;inset:0;z-index:99;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:var(--muted);font-size:15px;text-align:center;padding:24px}
+  #boot .spin{width:34px;height:34px;border:3px solid var(--line);border-top-color:var(--green);border-radius:50%;animation:sp .8s linear infinite}
+  #boot button{margin-top:6px;padding:10px 22px;border:0;border-radius:99px;background:var(--green);color:#fff;font:inherit;font-weight:700}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  @media(max-width:520px){h1{font-size:26px}.step span{display:none}.step.on span{display:inline}}
+</style></head>
+<body>
+<div id="boot"><div class="spin"></div><div id="bootMsg">載入中…</div></div>
+<div class="hero" id="hero">
+  <div class="logos hide" id="logos"></div>
+  <span class="tag" id="tag"></span>
+  <h1 id="t"></h1><p class="sub" id="st"></p>
+  <div class="spots" id="spots"></div>
+  <span class="dl" id="dl"></span>
+</div>
+
+<div class="steps">
+  <div class="step on" data-s="1"><i>01</i><span>活動介紹</span></div><div class="bar" data-b="1"></div>
+  <div class="step" data-s="2"><i>02</i><span>填寫資料</span></div><div class="bar" data-b="2"></div>
+  <div class="step" data-s="3"><i>03</i><span>完成報名</span></div>
+</div>
+
+<div class="wrap">
+  <!-- 步驟 1：活動介紹 -->
+  <section id="p1">
+    <div class="card"><h2>關於活動</h2><div class="intro" id="intro"></div><div class="photos" id="photos"></div></div>
+    <div class="card"><h2>活動資訊與行程</h2><div class="info" id="info"></div><div class="tl" id="tl"></div></div>
+    <div class="card fee"><h2 id="feeTitle"></h2><p id="feeText"></p><p class="note" id="feeNote"></p></div>
+    <div class="btns"><button class="main" id="toForm">我要報名 →</button></div>
+  </section>
+
+  <!-- 步驟 2：填寫資料 -->
+  <section id="p2" class="hide">
+    <div class="card">
+      <h2 id="formTitle"></h2>
+      <form id="f" novalidate>
+        <label>真實姓名 <span class="req">*</span><span class="hint">請填身分證件上的完整中文姓名，以利保險生效</span></label><input type="text" name="name">
+        <label>生理性別 <span class="req">*</span></label>
+        <div class="opts"><label><input type="radio" name="gender" value="男">男</label><label><input type="radio" name="gender" value="女">女</label></div>
+        <label>出生年月日 <span class="req">*</span></label><input type="date" name="birth" max="2026-12-31">
+        <label>身分證字號 <span class="req">*</span></label><input type="text" name="idNo" maxlength="10" autocapitalize="characters" placeholder="A123456789">
+        <label>行動電話 <span class="req">*</span></label><input type="tel" name="phone" placeholder="09xxxxxxxx">
+        <label>Email <span class="req">*</span></label><input type="email" name="email">
+
+        <div class="group"><p>緊急聯絡人</p>
+          <label>緊急聯絡人姓名 <span class="req">*</span><span class="hint">請填一位未參加本次活動的親友</span></label><input type="text" name="ecName">
+          <label>緊急聯絡人關係 <span class="req">*</span></label><input type="text" name="ecRel" placeholder="例：母親、配偶、朋友">
+          <label>緊急聯絡人電話 <span class="req">*</span></label><input type="tel" name="ecPhone">
+        </div>
+
+        <div class="group"><p>參與贊助費 <span id="feeAmt"></span></p>
+          <div class="bank" id="bank"></div>
+          <label>參與贊助費轉帳後五碼 <span class="req">*</span></label><input type="tel" name="last5" maxlength="5" inputmode="numeric" placeholder="12345">
+          <label>轉帳日期 <span class="req">*</span></label><input type="date" name="payDate">
+        </div>
+
+        <label class="agree"><input type="checkbox" name="agree"><span id="agreeText"></span></label>
+        <p class="privacy" id="privacyText"></p>
+        <div class="btns"><button type="button" class="ghost" id="back">← 上一步</button><button class="main" id="btn">送出報名</button></div>
+        <div class="err" id="err"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- 步驟 3：完成 -->
+  <section id="p3" class="hide">
+    <div class="card done">
+      <div class="big">🏔️</div><h2>報名成功！</h2>
+      <p>報名確認信已寄到你的信箱（沒看到請檢查垃圾郵件）。<br>活動前我們會再與你聯繫確認細節，活動當天見！</p>
+      <a class="linebtn hide" id="lineBtn" target="_blank">加入揪輪 Line 社群</a>
+    </div>
+  </section>
+</div>
+
+<script>
+  // 圖片載入失敗時，自動改用備用網址再試一次
+  document.addEventListener('error', function(e){
+    var t=e.target; if(!t || t.tagName!=='IMG' || t.dataset.fb) return;
+    var m=String(t.src).match(/googleusercontent\.com\/d\/([\w-]+)/); if(!m) return;
+    t.dataset.fb='1'; t.src='https://drive.google.com/thumbnail?id='+m[1]+'&sz=w1600';
+  }, true);
+  function $(id){return document.getElementById(id)}
+  function el(tag, text, cls){var e=document.createElement(tag); if(text!=null) e.textContent=text; if(cls) e.className=cls; return e}
+
+  // 送出：GitHub 版用 fetch，Apps Script 版用 google.script.run
+  function send(data, ok, fail){
+    if (window.google && google.script && google.script.run)
+      return google.script.run.withSuccessHandler(ok).withFailureHandler(fail).submitForm(data);
+    fetch(API, { method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(data) })
+      .then(function(r){ return r.json(); }).then(ok).catch(fail);
+  }
+
+  function boot(C){
+    $('boot').classList.add('hide');
+    $('tag').textContent = C.tag; $('t').textContent = C.title; $('st').textContent = C.subtitle;
+    $('formTitle').textContent = C.formTitle;
+    $('agreeText').textContent = C.agreeText; $('privacyText').textContent = C.privacyText;
+    if ((C.logos||[]).length){
+      C.logos.forEach(function(u,i){ if(i>0) $('logos').appendChild(el('span','×')); var im=el('img'); im.src=u; im.alt='logo'; $('logos').appendChild(im); });
+      $('logos').classList.remove('hide'); $('tag').classList.add('hide');
+    }
+    if (C.coverImage){ var H=$('hero'); H.style.backgroundImage = 'url("' + C.coverImage + '")'; H.classList.add('has-img');
+      H.style.setProperty('--dim', C.coverDim==null ? .55 : C.coverDim); if (C.coverFocus) H.style.setProperty('--focus', C.coverFocus); }
+    (C.intro||[]).forEach(function(p){ $('intro').appendChild(el('p',p)); });
+    (C.photos||[]).forEach(function(u){ var im=el('img'); im.src=u; im.loading='lazy'; im.alt=''; $('photos').appendChild(im); });
+    (C.info||[]).forEach(function(r){ var d=el('div'); d.appendChild(el('b',r[0])); d.appendChild(document.createTextNode(r[1])); $('info').appendChild(d); });
+    (C.schedule||[]).forEach(function(s){ var d=el('div'); d.appendChild(el('time',s[0])); d.appendChild(el('div',s[1],'it')); if(s[2]) d.appendChild(el('small',s[2])); $('tl').appendChild(d); });
+    $('feeAmt').textContent = C.feeAmount ? '｜' + C.feeAmount : '';
+    $('feeTitle').textContent = C.feeTitle; $('feeText').textContent = C.feeText; $('feeNote').textContent = C.feeNote;
+    (C.bank||[]).forEach(function(r){
+      var d=el('div'); d.appendChild(el('b',r[0])); d.appendChild(el('span',r[1]));
+      if (r[0]==='帳號'){ var c=el('button','複製','copy'); c.type='button';
+        c.onclick=function(){ var done=function(){ c.textContent='已複製'; setTimeout(function(){c.textContent='複製'},1500); };
+          if(navigator.clipboard) navigator.clipboard.writeText(r[1]).then(done,function(){}); };
+        d.appendChild(c); }
+      $('bank').appendChild(d);
+    });
+    if (C.lineUrl){ $('lineBtn').href=C.lineUrl; $('lineBtn').classList.remove('hide'); }
+
+    function showSpots(n){
+      if (C.closed){ $('spots').textContent='報名已截止'; $('dl').textContent=''; }
+      else { $('spots').textContent = n>0 ? '剩餘名額 '+n+' 位' : '名額已額滿'; $('dl').textContent = '報名截止：' + C.deadlineText; }
+      if (C.closed || n<=0){ $('toForm').disabled=true; $('toForm').textContent = C.closed ? '報名已截止' : '名額已額滿'; $('btn').disabled=true; }
+    }
+    showSpots(C.remaining);
+
+    function go(n){
+      [1,2,3].forEach(function(i){
+        $('p'+i).classList.toggle('hide', i!==n);
+        var s=document.querySelector('[data-s="'+i+'"]'); s.classList.toggle('on', i===n); s.classList.toggle('ok', i<n);
+        var b=document.querySelector('[data-b="'+i+'"]'); if(b) b.classList.toggle('ok', i<n);
+      });
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+    $('toForm').onclick = function(){ go(2); };
+    $('back').onclick = function(){ go(1); };
+
+    $('f').addEventListener('submit', function(e){
+      e.preventDefault(); $('err').textContent='';
+      var f=e.target, d={};
+      ['name','birth','idNo','phone','email','ecName','ecRel','ecPhone','last5','payDate'].forEach(function(k){ d[k]=f[k].value.trim(); });
+      var g=f.querySelector('[name=gender]:checked'); d.gender=g?g.value:'';
+      d.agree=f.agree.checked; d.idNo=d.idNo.toUpperCase();
+      var miss='';
+      if(!d.name) miss='請填寫真實姓名';
+      else if(!d.gender) miss='請選擇生理性別';
+      else if(!d.birth) miss='請填寫出生年月日';
+      else if(!/^[A-Z][1289]\d{8}$/.test(d.idNo)) miss='身分證字號格式不正確';
+      else if(!/^09\d{8}$/.test(d.phone.replace(/[-\s]/g,''))) miss='請填寫正確的行動電話';
+      else if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) miss='請填寫正確的 Email';
+      else if(!d.ecName) miss='請填寫緊急聯絡人姓名';
+      else if(!d.ecRel) miss='請填寫緊急聯絡人關係';
+      else if(!d.ecPhone) miss='請填寫緊急聯絡人電話';
+      else if(!/^\d{5}$/.test(d.last5)) miss='轉帳後五碼請填 5 位數字';
+      else if(!d.payDate) miss='請填寫轉帳日期';
+      else if(!d.agree) miss='請勾選同意聲明';
+      if(miss){ $('err').textContent=miss; return; }
+      $('btn').disabled=true; $('btn').textContent='送出中…';
+      send(d, function(r){
+        if(r.ok){ C.remaining=r.remaining; showSpots(r.remaining); go(3); }
+        else{ $('err').textContent=r.msg; $('btn').disabled=false; $('btn').textContent='送出報名'; }
+      }, function(){
+        $('err').textContent='送出失敗，請稍後再試（如果有收到確認信，代表已經報名成功，請不要重複送出）';
+        $('btn').disabled=false; $('btn').textContent='送出報名';
+      });
+    });
+  }
+
+  // ★ Apps Script 網址（部署後的 /exec 網址）
+  var API = 'https://script.google.com/macros/s/AKfycbwK_Wmwfq2IkQn3tLqcDRM-ePjofJkbg_9ftZ4P5WwHE-aIAYPuy4N5O2thSGGNnaoC/exec';
+  function load(n){
+    var m=$('bootMsg');
+    fetch(API + '?api=config').then(function(r){ return r.json(); }).then(boot).catch(function(){
+      if(n<2){ m.textContent='連線中，請稍候…'; setTimeout(function(){ load(n+1); }, 1500); return; }
+      m.textContent='頁面載入失敗，請檢查網路後再試一次';
+      var b=el('button','重新載入'); b.onclick=function(){ location.reload(); }; m.parentNode.appendChild(b);
+    });
+  }
+  load(0);
+</script>
+</body></html>
